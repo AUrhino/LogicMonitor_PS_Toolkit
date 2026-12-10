@@ -1,0 +1,26 @@
+
+#lmpst-shell{font:14px/1.45 Arial,Helvetica,sans-serif;background:#0a1327;color:#e5edf8;padding:18px;border-radius:10px;box-sizing:border-box}
+#lmpst-shell>.lmpst-header{background:#101b32;border:1px solid #293950;border-radius:10px;padding:20px;margin-bottom:14px}
+#lmpst-shell .lmpst-title{font-size:30px;font-weight:800;margin:0 0 5px;color:#f0f5ff}
+#lmpst-shell .lmpst-sub{color:#a3b3cb;margin:0 0 18px}
+#lmpst-shell .lmpst-tabs{display:flex;flex-wrap:wrap;gap:2px}
+#lmpst-shell .lmpst-tab{flex:1 1 145px;min-height:46px;padding:8px 12px;background:#22314a;color:#b8c7dc;border:1px solid #40516b;border-radius:6px;font-weight:700;cursor:pointer}
+#lmpst-shell .lmpst-tab[aria-selected=true]{background:#0879cb;color:white;border-color:#3b9de5}
+#lmpst-shell .lmpst-tab:focus-visible,#lmpst-shell summary:focus-visible,#lmpst-shell .lmpst-link:focus-visible{outline:2px solid #60c5ff;outline-offset:2px}
+#lmpst-shell .lmpst-panel{background:#101b32;border:1px solid #293950;border-radius:10px;padding:18px;margin-bottom:14px}
+#lmpst-shell .lmpst-panel[hidden]{display:none!important}
+#lmpst-shell .lmpst-heading{font-size:21px;color:#e5edf8;border-bottom:2px solid #0879cb;padding-bottom:10px;margin:0 0 12px}
+#lmpst-shell .lmpst-tool{border:1px solid #40516b;border-radius:8px;margin:8px 0;background:#17263e;overflow:hidden}
+#lmpst-shell .lmpst-tool>summary{padding:12px 14px;color:#f0f5ff;cursor:pointer;font-weight:700}
+#lmpst-shell .lmpst-tool>summary small{float:right;color:#b0c7e0;font-weight:400}
+#lmpst-shell .lmpst-tool-body{background:white;color:#263238;padding:10px;overflow:auto}
+#lmpst-shell .lmpst-desc,#lmpst-shell .lmpst-note{font-size:12px;color:#526477;margin:5px 0 12px}
+#lmpst-shell .lmpst-index-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}
+#lmpst-shell .lmpst-index-group{border-top:1px solid #40516b;padding-top:9px}
+#lmpst-shell .lmpst-link{display:block;text-align:left;background:none;border:0;color:#8dceff;padding:4px 0;cursor:pointer;font:inherit}
+#lmpst-shell .lmpst-link:hover{text-decoration:underline}
+#lmpst-shell .lmpst-original{margin-bottom:8px;min-width:0}
+#lmpst-shell .lmpst-error{color:#a31a1a;padding:10px}
+
+#lmpst-shell .lmpst-version{font-size:14px;font-weight:600;color:#a3b3cb;vertical-align:middle;margin-left:10px}
+#lmpst-shell #lmpst-tool-42>.lmpst-tool-body{background:#101b32;padding:0}
