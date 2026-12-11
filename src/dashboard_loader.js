@@ -6,7 +6,7 @@ if(!host || host.dataset.loading==="yes" || host.dataset.ready==="yes") return;
 host.dataset.loading="yes";
 const root=host.querySelector("#lm-ps-toolkit-root");
 const status=host.querySelector("#lm-ps-loader-status");
-const OWNER="AUrhino", REPO="LogicMonitor_PS_Toolkit", FALLBACK="2.2.0";
+const OWNER="AUrhino", REPO="LogicMonitor_PS_Toolkit", FALLBACK="2.2.1";
 const raw=`https://raw.githubusercontent.com/${OWNER}/${REPO}/main/manifest.json`;
 const cdn=`https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}`;
 const valid=v=>typeof v==="string" && /^\d+\.\d+\.\d+$/.test(v);
