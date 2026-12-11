@@ -1,8 +1,0 @@
-{
-  "name": "LogicMonitor PS Toolkit",
-  "version": "2.2.0",
-  "channel": "stable",
-  "releaseDate": "2026-12-11",
-  "javascript": "src/LogicMonitor_PS_Toolkit.js",
-  "stylesheet": "src/LogicMonitor_PS_Toolkit.css"
-}
